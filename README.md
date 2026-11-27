@@ -52,7 +52,7 @@ An open-source, interactive 3D simulator for solar and lunar eclipses, built wit
 
 ---
 
-## Key Features
+**Key Features**
 
 
 - Catalogue of **71,264 solar** and **72,272 lunar eclipses**, spanning approximately 30,000 years (13,000 BC–17,000 AD).
@@ -62,6 +62,36 @@ An open-source, interactive 3D simulator for solar and lunar eclipses, built wit
 - Contact-time comparisons against Xavier Jubier for three selected total solar eclipses showed a maximum difference of **1.7 seconds** in the documented test cases.
 
 **[Source code](https://github.com/Dragos112358/Eclipse-Simulator-3D)** · **[Trailer](https://www.youtube.com/watch?v=sYdvDpyHnCw)** · **[Full demo](https://www.youtube.com/watch?v=clGfikjfNSE)** · **[Download](https://gabyboncan.gumroad.com/l/txlkbg)** · **[itch.io](https://dragosboncan.itch.io/3d-eclipse-simulator)**
+
+
+### 🌘 [EclipseKit — Python Solar & Lunar Eclipse Toolkit](https://github.com/Dragos112358/EclipseKit)
+
+A modular Python library for **numerical solar and lunar eclipse astronomy**, developed through the extraction and refactoring of the astronomical computation layer behind the 3D Eclipse Simulator.
+
+EclipseKit makes reusable eclipse-calculation capabilities available as an independent Python package for scientific applications, research workflows, notebooks, command-line tools and GIS-oriented processing.
+
+**Key Features:**
+
+- **Solar Eclipse Calculations** — Local eclipse circumstances, C1–C4 contact times, maximum eclipse, magnitude, obscuration, solar altitude and azimuth.
+- **Global Shadow Geometry** — Solar-eclipse central paths, umbral and penumbral shadow corridors, WGS84 ellipsoid intersections and geographic exports (GeoJSON, CSV and KML).
+- **Lunar Eclipse Calculations** — Penumbral, partial and total eclipse classification, P1/U1/U2/maximum/U3/U4/P4 contacts, and local visibility with moonrise/moonset and horizon-profile support.
+- **Independent Besselian Backend** — Calculations from explicitly supplied published Besselian elements, including local circumstances, greatest eclipse and central-line points.
+- **Lunar Topography & Limb Modelling** — Provider-neutral lunar-limb interfaces, PDS3/PDS4 DEM support, optional GeoTIFF/JPEG 2000 adapters, tiled access, coordinate-frame transformations and DEM mosaics.
+- **Scientific Computing & Validation** — JPL planetary ephemerides, configurable numerical models, uncertainty propagation, observation planning and reproducible comparisons against published astronomical references.
+
+**Technology:** `Python` · `NumPy` · `Skyfield` · `JPL DE440s/DE441` · `WGS84` · `Scientific Computing` · `GIS`
+
+**Python:** 3.10+ · **License:** Apache-2.0 · **Current release:** `0.1.0a1` (Alpha)
+
+**Installation:**
+
+```bash
+python -m pip install --pre eclipsekit
+```
+
+**[Documentation](https://dragos112358.github.io/EclipseKit/)** · **[PyPI](https://pypi.org/project/eclipsekit/)** · **[GitHub Repository](https://github.com/Dragos112358/EclipseKit)** · **[Discussions](https://github.com/Dragos112358/EclipseKit/discussions)**
+
+---
 
 ### ♟️ [AI Chess Bot](https://github.com/Dragos112358/ai-chess-bot)
 
