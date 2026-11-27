@@ -63,6 +63,7 @@ An open-source, interactive 3D simulator for solar and lunar eclipses, built wit
 
 **[Source code](https://github.com/Dragos112358/Eclipse-Simulator-3D)** · **[Trailer](https://www.youtube.com/watch?v=sYdvDpyHnCw)** · **[Full demo](https://www.youtube.com/watch?v=clGfikjfNSE)** · **[Download](https://gabyboncan.gumroad.com/l/txlkbg)** · **[itch.io](https://dragosboncan.itch.io/3d-eclipse-simulator)**
 
+---
 
 ### 🌘 [EclipseKit — Python Solar & Lunar Eclipse Toolkit](https://github.com/Dragos112358/EclipseKit)
 
