@@ -1,4 +1,4 @@
-&#x20;\<div align="center">
+<div align="center">
 
 # Hi, I'm Dragoș Boncan 👋
 
@@ -10,7 +10,7 @@ I build software at the intersection of **scientific computing, machine learning
 
 [GitHub](https://github.com/Dragos112358) · [LinkedIn](https://www.linkedin.com/in/dragos-eduard-gabriel-boncan-837b1b354/) · [Personal website](https://dragos112358.github.io/)
 
-\</div>
+</div>
 
 ---
 
@@ -24,11 +24,17 @@ Unlike the original Unreal Engine desktop application, this project provides a s
 
 The browser edition reuses the original Python astronomy implementation through a dedicated FastAPI backend adapter, while providing its own frontend, rendering architecture, and interaction systems.
 
-\<div align="center">
-
-\<a href="[https://github.com/Dragos112358/Eclipse-Simulator-3D-Browser](https://github.com/Dragos112358/Eclipse-Simulator-3D-Browser)"> \<img src="[https://raw.githubusercontent.com/Dragos112358/Eclipse-Simulator-3D-Browser/main/docs/images/art-gallery/01.png](https://raw.githubusercontent.com/Dragos112358/Eclipse-Simulator-3D-Browser/main/docs/images/art-gallery/01.png)" alt="Browser Edition - Aerial exploration over a 3D city" width="32%"> \</a> \<a href="[https://github.com/Dragos112358/Eclipse-Simulator-3D-Browser](https://github.com/Dragos112358/Eclipse-Simulator-3D-Browser)"> \<img src="[https://raw.githubusercontent.com/Dragos112358/Eclipse-Simulator-3D-Browser/main/docs/images/art-gallery/02.png](https://raw.githubusercontent.com/Dragos112358/Eclipse-Simulator-3D-Browser/main/docs/images/art-gallery/02.png)" alt="Browser Edition - Total solar eclipse observation" width="32%"> \</a> \<a href="[https://github.com/Dragos112358/Eclipse-Simulator-3D-Browser](https://github.com/Dragos112358/Eclipse-Simulator-3D-Browser)"> \<img src="[https://raw.githubusercontent.com/Dragos112358/Eclipse-Simulator-3D-Browser/main/docs/images/art-gallery/12.png](https://raw.githubusercontent.com/Dragos112358/Eclipse-Simulator-3D-Browser/main/docs/images/art-gallery/12.png)" alt="Browser Edition - Global solar eclipse path" width="32%"> \</a>
-
-\</div>
+<p align="center">
+  <a href="https://github.com/Dragos112358/Eclipse-Simulator-3D-Browser">
+    <img src="https://raw.githubusercontent.com/Dragos112358/Eclipse-Simulator-3D-Browser/main/docs/images/art-gallery/01.png" alt="Browser Edition — Aerial exploration over a 3D city" width="32%">
+  </a>
+  <a href="https://github.com/Dragos112358/Eclipse-Simulator-3D-Browser">
+    <img src="https://raw.githubusercontent.com/Dragos112358/Eclipse-Simulator-3D-Browser/main/docs/images/art-gallery/02.png" alt="Browser Edition — Total solar eclipse observation" width="32%">
+  </a>
+  <a href="https://github.com/Dragos112358/Eclipse-Simulator-3D-Browser">
+    <img src="https://raw.githubusercontent.com/Dragos112358/Eclipse-Simulator-3D-Browser/main/docs/images/art-gallery/12.png" alt="Browser Edition — Global solar eclipse path" width="32%">
+  </a>
+</p>
 
 **Key Features**
 
@@ -56,23 +62,25 @@ An open-source, interactive 3D simulator for solar and lunar eclipses, built wit
 
 A standalone desktop application focused on high-fidelity real-time 3D rendering, astronomical visualization, and geospatial eclipse simulation.
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/Dragos112358/Eclipse-Simulator-3D](https://github.com/Dragos112358/Eclipse-Simulator-3D)"> \<img src="Hero.png" alt="3D Eclipse Simulator - Main application view" width="100%"> \</a>
+<a href="https://github.com/Dragos112358/Eclipse-Simulator-3D">
+  <img src="Hero.png" alt="3D Eclipse Simulator — Main application view" width="100%">
+</a>
 
-\<br>\<br>
+<br><br>
 
-\<a href="[https://github.com/Dragos112358/Eclipse-Simulator-3D](https://github.com/Dragos112358/Eclipse-Simulator-3D)">
-\<img src="Shadow_cone_2026.png" alt="Real-time 3D umbra and penumbra shadow cones" width="100%">
-\</a>
+<a href="https://github.com/Dragos112358/Eclipse-Simulator-3D">
+  <img src="Shadow_cone_2026.png" alt="Real-time 3D umbra and penumbra shadow cones" width="100%">
+</a>
 
-\<br>\<br>
+<br><br>
 
-\<a href="[https://github.com/Dragos112358/Eclipse-Simulator-3D](https://github.com/Dragos112358/Eclipse-Simulator-3D)">
-\<img src="Star_night.png" alt="Astronomical night sky and star field" width="100%">
-\</a>
+<a href="https://github.com/Dragos112358/Eclipse-Simulator-3D">
+  <img src="Star_night.png" alt="Astronomical night sky and star field" width="100%">
+</a>
 
-\</div>
+</div>
 
 **Key Features**
 
@@ -142,28 +150,22 @@ An implementation and performance-study project exploring the **Canny edge-detec
 
 ## Technical Interests & Tools
 
-**Languages**
-
+**Languages**  
 `C++` · `Python` · `C` · `Java` · `MATLAB` · `.NET` · `HTML/CSS` · `Assembly`
 
-**Machine Learning & AI**
-
+**Machine Learning & AI**  
 `PyTorch` · `ONNX` · `ONNX Runtime Web` · `Neural Networks` · `Monte Carlo Tree Search`
 
-**Scientific & Geospatial Computing**
-
+**Scientific & Geospatial Computing**  
 `Skyfield` · `JPL DE441` · `CesiumJS` · `Cesium for Unreal` · `WGS84` · `Numerical Geometry` · `GIS`
 
-**Parallel & High-Performance Computing**
-
+**Parallel & High-Performance Computing**  
 `CUDA` · `OpenMP` · `MPI` · `Pthreads` · `Profiling`
 
-**Web Development & Backend**
-
+**Web Development & Backend**  
 `React` · `TypeScript` · `FastAPI` · `Vite` · `Docker` · `REST APIs`
 
-**3D & Interactive Applications**
-
+**3D & Interactive Applications**  
 `Unreal Engine 5` · `CesiumJS` · `Real-Time Rendering` · `Scientific Visualization` · `3D Graphics`
 
 ---
