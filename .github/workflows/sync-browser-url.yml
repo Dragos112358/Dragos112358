@@ -1,0 +1,105 @@
+name: Sync live Browser Edition URL to profile README
+
+on:
+  schedule:
+    # Runs twice daily (UTC). Also runs whenever the Browser Edition README changes.
+    - cron: "17 */12 * * *"
+  workflow_dispatch:
+  repository_dispatch:
+    types: [browser-url-updated]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-browser-url
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Fetch Browser Edition README and extract current URL
+        id: active-url
+        env:
+          SOURCE_README: https://raw.githubusercontent.com/Dragos112358/Eclipse-Simulator-3D-Browser/main/README.md
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error "$SOURCE_README" -o /tmp/browser-readme.md
+          python - <<'PY'
+          import os
+          import re
+          from pathlib import Path
+
+          source = Path("/tmp/browser-readme.md").read_text(encoding="utf-8")
+          match = re.search(
+              r"<!-- ACTIVE_BROWSER_LINK_START -->\s*"
+              r"## \[🌐 Active Browser Link\]\((https?://[^)]+)\)\s*"
+              r"<!-- ACTIVE_BROWSER_LINK_END -->",
+              source,
+          )
+          if not match:
+              raise SystemExit("Active Browser Link markers or URL not found in source README.")
+
+          url = match.group(1).strip()
+          if not re.fullmatch(r"https?://[^\s)]+", url):
+              raise SystemExit(f"Invalid active browser URL: {url}")
+
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              output.write(f"url={url}\n")
+          print(f"Found active browser URL: {url}")
+          PY
+
+      - name: Replace live URL in profile README
+        env:
+          ACTIVE_URL: ${{ steps.active-url.outputs.url }}
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import os
+          import re
+          from pathlib import Path
+
+          path = Path("README.md")
+          text = path.read_text(encoding="utf-8")
+          url = os.environ["ACTIVE_URL"]
+          replacement = (
+              "<!-- ACTIVE_BROWSER_LINK_START -->\n"
+              '<p align="center">\n'
+              f'  <a href="{url}"><strong>🌐 Open the live browser simulator</strong></a>\n'
+              "  <br>\n"
+              '  <sub>Live deployment URL synchronized automatically from the Browser Edition repository.</sub>\n'
+              "</p>\n"
+              "<!-- ACTIVE_BROWSER_LINK_END -->"
+          )
+          updated, count = re.subn(
+              r"<!-- ACTIVE_BROWSER_LINK_START -->.*?<!-- ACTIVE_BROWSER_LINK_END -->",
+              lambda _: replacement,
+              text,
+              count=1,
+              flags=re.S,
+          )
+          if count != 1:
+              raise SystemExit("Active URL markers not found in profile README.")
+          if updated != text:
+              path.write_text(updated, encoding="utf-8")
+              print("Profile README updated.")
+          else:
+              print("Profile README already has the current URL.")
+          PY
+
+      - name: Commit and push when changed
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- README.md; then
+            echo "No update needed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: sync active Browser Edition URL"
+          git push

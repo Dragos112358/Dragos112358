@@ -1,3 +1,4 @@
+<!-- PROFILE_README_START -->
 <div align="center">
 
 # Hi, I'm Dragoș Boncan 👋
@@ -24,15 +25,23 @@ Unlike the original Unreal Engine desktop application, this project provides a s
 
 The browser edition reuses the original Python astronomy implementation through a dedicated FastAPI backend adapter, while providing its own frontend, rendering architecture, and interaction systems.
 
+<!-- ACTIVE_BROWSER_LINK_START -->
 <p align="center">
-  <a href="https://github.com/Dragos112358/Eclipse-Simulator-3D-Browser">
-    <img src="https://raw.githubusercontent.com/Dragos112358/Eclipse-Simulator-3D-Browser/main/docs/images/art-gallery/01.png" alt="Browser Edition — Aerial exploration over a 3D city" width="32%">
+  <a href="https://lobby-gmbh-hansen-wanted.trycloudflare.com"><strong>🌐 Open the live browser simulator</strong></a>
+  <br>
+  <sub>Live deployment URL synchronized automatically from the Browser Edition repository.</sub>
+</p>
+<!-- ACTIVE_BROWSER_LINK_END -->
+
+<p align="center">
+  <a href="https://github.com/Dragos112358/Eclipse-Simulator-3D-Browser/blob/main/docs/images/art-gallery/01.png">
+    <img src="https://raw.githubusercontent.com/Dragos112358/Eclipse-Simulator-3D-Browser/main/docs/images/art-gallery/01.png" alt="Aerial exploration over a 3D city" width="32%">
   </a>
-  <a href="https://github.com/Dragos112358/Eclipse-Simulator-3D-Browser">
-    <img src="https://raw.githubusercontent.com/Dragos112358/Eclipse-Simulator-3D-Browser/main/docs/images/art-gallery/02.png" alt="Browser Edition — Total solar eclipse observation" width="32%">
+  <a href="https://github.com/Dragos112358/Eclipse-Simulator-3D-Browser/blob/main/docs/images/art-gallery/02.png">
+    <img src="https://raw.githubusercontent.com/Dragos112358/Eclipse-Simulator-3D-Browser/main/docs/images/art-gallery/02.png" alt="Total solar eclipse observation" width="32%">
   </a>
-  <a href="https://github.com/Dragos112358/Eclipse-Simulator-3D-Browser">
-    <img src="https://raw.githubusercontent.com/Dragos112358/Eclipse-Simulator-3D-Browser/main/docs/images/art-gallery/12.png" alt="Browser Edition — Global solar eclipse path" width="32%">
+  <a href="https://github.com/Dragos112358/Eclipse-Simulator-3D-Browser/blob/main/docs/images/art-gallery/12.png">
+    <img src="https://raw.githubusercontent.com/Dragos112358/Eclipse-Simulator-3D-Browser/main/docs/images/art-gallery/12.png" alt="Global solar eclipse path" width="32%">
   </a>
 </p>
 
@@ -40,7 +49,7 @@ The browser edition reuses the original Python astronomy implementation through 
 
 - Interactive 3D Earth with Cesium World Terrain, global imagery, geospatial positioning, and multiple camera perspectives.
 - Controllable 3D drone with flight physics, independent movement controls, terrain-aware altitude handling, and first-person observation.
-- Multiple observation modes, including ground-level, FPV, cinematic, satellite, Low Earth Orbit (LEO), and Geostationary Orbit (GEO).
+- Six observation perspectives: ground/FOLLOW, FPV, cinematic/orbit, satellite/overhead, LEO, and GEO.
 - Astronomical time simulation with calendar navigation, forward/reverse playback, and configurable simulation speed.
 - Live visualization and tracking of the Sun, Moon, Mercury, Venus, Mars, Jupiter, Saturn, Uranus, and Neptune.
 - Local solar eclipse calculations, including C1–C4 contact times, maximum eclipse, magnitude, obscuration, solar altitude, and azimuth.
@@ -52,7 +61,60 @@ The browser edition reuses the original Python astronomy implementation through 
 
 **Technology:** `React 19` · `TypeScript` · `CesiumJS` · `Python` · `FastAPI` · `Skyfield` · `JPL DE441` · `NumPy` · `Vite` · `Docker`
 
-**Links:** [Source Code](https://github.com/Dragos112358/Eclipse-Simulator-3D-Browser) · [Original Unreal Engine Edition](https://github.com/Dragos112358/Eclipse-Simulator-3D) · [Documentation](https://github.com/Dragos112358/Eclipse-Simulator-3D-Browser#readme) · [Issues](https://github.com/Dragos112358/Eclipse-Simulator-3D-Browser/issues)
+**Links:** [Source Code](https://github.com/Dragos112358/Eclipse-Simulator-3D-Browser) · [Original Unreal Engine Edition](https://github.com/Dragos112358/Eclipse-Simulator-3D) · [Full Documentation](https://github.com/Dragos112358/Eclipse-Simulator-3D-Browser#readme) · [Issues](https://github.com/Dragos112358/Eclipse-Simulator-3D-Browser/issues)
+
+<details>
+<summary><strong>View all 12 Browser Edition screenshots</strong></summary>
+
+### 01 · Aerial Exploration Over a 3D City
+
+<p align="center"><a href="https://github.com/Dragos112358/Eclipse-Simulator-3D-Browser/blob/main/docs/images/art-gallery/01.png"><img src="https://raw.githubusercontent.com/Dragos112358/Eclipse-Simulator-3D-Browser/main/docs/images/art-gallery/01.png" alt="Aerial view of a detailed 3D city with terrain and observer telemetry" width="100%"></a></p>
+
+### 02 · Total Solar Eclipse Observation
+
+<p align="center"><a href="https://github.com/Dragos112358/Eclipse-Simulator-3D-Browser/blob/main/docs/images/art-gallery/02.png"><img src="https://raw.githubusercontent.com/Dragos112358/Eclipse-Simulator-3D-Browser/main/docs/images/art-gallery/02.png" alt="Close-up view of a total solar eclipse with lunar and solar observation telemetry" width="100%"></a></p>
+
+### 03 · Local Solar Eclipse Circumstances
+
+<p align="center"><a href="https://github.com/Dragos112358/Eclipse-Simulator-3D-Browser/blob/main/docs/images/art-gallery/03.png"><img src="https://raw.githubusercontent.com/Dragos112358/Eclipse-Simulator-3D-Browser/main/docs/images/art-gallery/03.png" alt="Local solar eclipse circumstances and contact information panel" width="100%"></a></p>
+
+### 04 · Solar Eclipse Catalogue
+
+<p align="center"><a href="https://github.com/Dragos112358/Eclipse-Simulator-3D-Browser/blob/main/docs/images/art-gallery/04.png"><img src="https://raw.githubusercontent.com/Dragos112358/Eclipse-Simulator-3D-Browser/main/docs/images/art-gallery/04.png" alt="Solar eclipse catalogue with event list and filtering controls" width="100%"></a></p>
+
+### 05 · Detailed Eclipse Event and City Visibility
+
+<p align="center"><a href="https://github.com/Dragos112358/Eclipse-Simulator-3D-Browser/blob/main/docs/images/art-gallery/05.png"><img src="https://raw.githubusercontent.com/Dragos112358/Eclipse-Simulator-3D-Browser/main/docs/images/art-gallery/05.png" alt="Detailed 2026 total solar eclipse entry with event parameters and city visibility table" width="100%"></a></p>
+
+### 06 · Jupiter — Optical Tracking at Night
+
+<p align="center"><a href="https://github.com/Dragos112358/Eclipse-Simulator-3D-Browser/blob/main/docs/images/art-gallery/06.png"><img src="https://raw.githubusercontent.com/Dragos112358/Eclipse-Simulator-3D-Browser/main/docs/images/art-gallery/06.png" alt="Close-up night-sky view of Jupiter with live astronomical telemetry" width="100%"></a></p>
+
+### 07 · Jupiter — Daylight Observation
+
+<p align="center"><a href="https://github.com/Dragos112358/Eclipse-Simulator-3D-Browser/blob/main/docs/images/art-gallery/07.png"><img src="https://raw.githubusercontent.com/Dragos112358/Eclipse-Simulator-3D-Browser/main/docs/images/art-gallery/07.png" alt="Jupiter selected as an optical target against a bright daytime sky" width="100%"></a></p>
+
+### 08 · Dense Star Field Above the Horizon
+
+<p align="center"><a href="https://github.com/Dragos112358/Eclipse-Simulator-3D-Browser/blob/main/docs/images/art-gallery/08.png"><img src="https://raw.githubusercontent.com/Dragos112358/Eclipse-Simulator-3D-Browser/main/docs/images/art-gallery/08.png" alt="Dense star field rendered above a 3D city horizon" width="100%"></a></p>
+
+### 09 · Constellations and Star Identification
+
+<p align="center"><a href="https://github.com/Dragos112358/Eclipse-Simulator-3D-Browser/blob/main/docs/images/art-gallery/09.png"><img src="https://raw.githubusercontent.com/Dragos112358/Eclipse-Simulator-3D-Browser/main/docs/images/art-gallery/09.png" alt="Constellation artwork, star labels and connecting lines in the 3D sky" width="100%"></a></p>
+
+### 10 · Atmospheric Conditions Controls
+
+<p align="center"><a href="https://github.com/Dragos112358/Eclipse-Simulator-3D-Browser/blob/main/docs/images/art-gallery/10.png"><img src="https://raw.githubusercontent.com/Dragos112358/Eclipse-Simulator-3D-Browser/main/docs/images/art-gallery/10.png" alt="Atmospheric conditions panel with cloud and fog adjustment controls" width="100%"></a></p>
+
+### 11 · Earth Against the Star Field
+
+<p align="center"><a href="https://github.com/Dragos112358/Eclipse-Simulator-3D-Browser/blob/main/docs/images/art-gallery/11.png"><img src="https://raw.githubusercontent.com/Dragos112358/Eclipse-Simulator-3D-Browser/main/docs/images/art-gallery/11.png" alt="Earth viewed from space against a dense star field" width="100%"></a></p>
+
+### 12 · Global Solar Eclipse Path
+
+<p align="center"><a href="https://github.com/Dragos112358/Eclipse-Simulator-3D-Browser/blob/main/docs/images/art-gallery/12.png"><img src="https://raw.githubusercontent.com/Dragos112358/Eclipse-Simulator-3D-Browser/main/docs/images/art-gallery/12.png" alt="Earth globe with the central solar eclipse path displayed across its surface" width="100%"></a></p>
+
+</details>
 
 ---
 
@@ -65,19 +127,19 @@ A standalone desktop application focused on high-fidelity real-time 3D rendering
 <div align="center">
 
 <a href="https://github.com/Dragos112358/Eclipse-Simulator-3D">
-  <img src="Hero.png" alt="3D Eclipse Simulator — Main application view" width="100%">
+  <img src="https://raw.githubusercontent.com/Dragos112358/Eclipse-Simulator-3D/main/Hero.png" alt="3D Eclipse Simulator — Main application view" width="100%">
 </a>
 
 <br><br>
 
 <a href="https://github.com/Dragos112358/Eclipse-Simulator-3D">
-  <img src="Shadow_cone_2026.png" alt="Real-time 3D umbra and penumbra shadow cones" width="100%">
+  <img src="https://raw.githubusercontent.com/Dragos112358/Eclipse-Simulator-3D/main/Shadow_cone_2026.png" alt="Real-time 3D umbra and penumbra shadow cones" width="100%">
 </a>
 
 <br><br>
 
 <a href="https://github.com/Dragos112358/Eclipse-Simulator-3D">
-  <img src="Star_night.png" alt="Astronomical night sky and star field" width="100%">
+  <img src="https://raw.githubusercontent.com/Dragos112358/Eclipse-Simulator-3D/main/Star_night.png" alt="Astronomical night sky and star field" width="100%">
 </a>
 
 </div>
