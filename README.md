@@ -27,7 +27,7 @@ The browser edition reuses the original Python astronomy implementation through 
 
 <!-- ACTIVE_BROWSER_LINK_START -->
 <p align="center">
-  <a href="https://architect-babies-feel-trading.trycloudflare.com"><strong>🌐 Open the live browser simulator</strong></a>
+  <a href="https://women-regression-away-abroad.trycloudflare.com/"><strong>🌐 Open the live browser simulator</strong></a>
   <br>
   <sub>Live deployment URL synchronized automatically from the Browser Edition repository.</sub>
 </p>
